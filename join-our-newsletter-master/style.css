@@ -1,0 +1,58 @@
+@charset "UTF-8";
+@media (width: 1280px){}; /*desktop*/
+@media (width: 1024px){}; /*tablet*/
+@media (width: 640px){}; /*mobile*/
+
+:root {
+    --font-family: 'Poppins'; 
+    
+    /*HEADING*/
+    --font-size-heading: 48px; 
+    --font-weight-heading: 600 SemiBold;
+    
+    /*SUBHEADING*/
+    --font-size-subheading: 20px;
+    --font-weight-subheading: 400 Regular;
+    
+    /*PLACEHOLDER*/
+    --font-size-placeholder: 16px;
+    --font-weight-placeholder: 500 Medium;  
+   
+    /*BUTTON TEXT */
+    --font-size-buttontext: 16px; 
+    --font-weight-buttontext: 600 SemiBold; 
+    
+    /*HELPER TEXT*/
+    --font-size-helpertext: 14px;
+    --font-weight-helpertext: 400 Regular; 
+
+    /*COLORS*/
+
+    /*HEADING*/
+    --heading-color: #000000;
+
+    /*SUBHEADING*/
+    --subheading-color: #6C727F;
+
+    /*PLACEHOLDER*/
+    --placeholder-color: #394150;
+    --placeholder-background: #E5E7EB;
+
+    /*BUTTON*/
+    --button-background: #284BCE;
+    --button-text: #FFFFFF; 
+
+
+    /*HELPER TEXT */
+    --helper-color: #6C727F;
+
+    /*CONTAINER*/
+    --container-background: #FFFFFF;
+    --container-box-shadow: #E5E7EB;
+
+    /*BODY*/
+
+    --body-background: #F9FAFB;
+
+    
+}
