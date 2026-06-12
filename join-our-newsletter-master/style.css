@@ -1,58 +1,165 @@
 @charset "UTF-8";
-@media (width: 1280px){}; /*desktop*/
-@media (width: 1024px){}; /*tablet*/
-@media (width: 640px){}; /*mobile*/
+
+@media (width: 1280px) {
+    body {
+        height: 100vh;
+        align-self: center;
+        justify-self: center;
+        
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        box-sizing: border-box;
+        box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.03);
+        align-content: center;
+        justify-content: center;
+        border-width: 6px;
+         
+            
+    }
+}
+
+@media (width: 1024px) {
+    body {
+        height: 100vh;
+        align-self: center;
+        justify-self: center;
+        
+
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        box-sizing: border-box;
+        box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.03);
+        align-content: center;
+        justify-content: center;
+         
+            
+    }
+}
+
+@media (width: 640px) {
+    body {
+        height: 100vh;
+        align-self: center;
+        justify-self: center;
+        
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        box-sizing: border-box;
+        box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.03);
+        align-content: center;
+        justify-content: center;
+        
+        
+            
+    }
+}
 
 :root {
-    --font-family: 'Poppins'; 
-    
-    /*HEADING*/
-    --font-size-heading: 48px; 
-    --font-weight-heading: 600 SemiBold;
-    
-    /*SUBHEADING*/
+    --font-family: "Poppins";
+
+    /* HEADING */
+    --font-size-heading: 48px;
+    --font-weight-heading: bold;
+
+    /* SUBHEADING */
     --font-size-subheading: 20px;
-    --font-weight-subheading: 400 Regular;
-    
-    /*PLACEHOLDER*/
+    --font-weight-subheading: light;
+
+    /* PLACEHOLDER */
     --font-size-placeholder: 16px;
-    --font-weight-placeholder: 500 Medium;  
-   
-    /*BUTTON TEXT */
-    --font-size-buttontext: 16px; 
-    --font-weight-buttontext: 600 SemiBold; 
-    
-    /*HELPER TEXT*/
+    --font-weight-placeholder: medium;
+
+    /* BUTTON TEXT */
+    --font-size-buttontext: 16px;
+    --font-weight-buttontext: bold;
+
+    /* HELPER TEXT */
     --font-size-helpertext: 14px;
-    --font-weight-helpertext: 400 Regular; 
+    --font-weight-helpertext: normal;
 
-    /*COLORS*/
+    /* COLORS */
 
-    /*HEADING*/
+    /* HEADING */
     --heading-color: #000000;
 
-    /*SUBHEADING*/
-    --subheading-color: #6C727F;
+    /* SUBHEADING */
+    --subheading-color: #6c727f;
 
-    /*PLACEHOLDER*/
+    /* PLACEHOLDER */
     --placeholder-color: #394150;
-    --placeholder-background: #E5E7EB;
+    --placeholder-background: #e5e7eb;
 
-    /*BUTTON*/
-    --button-background: #284BCE;
-    --button-text: #FFFFFF; 
+    /* BUTTON */
+    --button-background: #284bce;
+    --button-text: #ffffff;
 
+    /* HELPER TEXT */
+    --helper-color: #6c727f;
 
-    /*HELPER TEXT */
-    --helper-color: #6C727F;
+    /* CONTAINER */
+    --container-background: #ffffff;
+    --container-box-shadow: #e5e7eb;
 
-    /*CONTAINER*/
-    --container-background: #FFFFFF;
-    --container-box-shadow: #E5E7EB;
-
-    /*BODY*/
-
-    --body-background: #F9FAFB;
-
-    
+    /* BODY */
+    --body-background: #f9fafb;
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--body-background);
+    font-family: var(--font-family);
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid salmon; 
+    align-items: center;
+    justify-items: center;
+    border-width: 6px;
+}
+
+#logo {
+    align-self: center; 
+    justify-self: center;
+}
+
+#heading {
+    align-self: center;
+    justify-self: center;
+    text-align: center;
+    font-family: var(--font-family);
+    font-size: var(--font-size-heading);
+    font-weight: var(--font-weight-heading);
+    color: var(--color-heading); 
+}
+
+#subheading {
+    align-self: center;
+    justify-self: center;
+    text-align: center;
+    font-family: var(--font-family);
+    font-size: var(--font-size-subheading);
+    font-weight: var(--font-weight-subheading);
+    color: var(--subheading-color); 
+}
+
+footer {
+    display: flex; 
+    align-content:flex-end;
+}
+
