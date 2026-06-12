@@ -1,165 +1,168 @@
 @charset "UTF-8";
 
-@media (width: 1280px) {
-    body {
-        height: 100vh;
-        align-self: center;
-        justify-self: center;
-        
-    }
-
-    .header {
-        display: flex;
-        flex-direction: column;
-        box-sizing: border-box;
-        box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.03);
-        align-content: center;
-        justify-content: center;
-        border-width: 6px;
-         
-            
-    }
-}
-
-@media (width: 1024px) {
-    body {
-        height: 100vh;
-        align-self: center;
-        justify-self: center;
-        
-
-    }
-
-    .header {
-        display: flex;
-        flex-direction: column;
-        box-sizing: border-box;
-        box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.03);
-        align-content: center;
-        justify-content: center;
-         
-            
-    }
-}
-
-@media (width: 640px) {
-    body {
-        height: 100vh;
-        align-self: center;
-        justify-self: center;
-        
-    }
-
-    .header {
-        display: flex;
-        flex-direction: column;
-        box-sizing: border-box;
-        box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.03);
-        align-content: center;
-        justify-content: center;
-        
-        
-            
-    }
-}
-
 :root {
-    --font-family: "Poppins";
+    --font-family: "Poppins", sans-serif;
 
-    /* HEADING */
-    --font-size-heading: 48px;
-    --font-weight-heading: bold;
-
-    /* SUBHEADING */
-    --font-size-subheading: 20px;
-    --font-weight-subheading: light;
-
-    /* PLACEHOLDER */
-    --font-size-placeholder: 16px;
-    --font-weight-placeholder: medium;
-
-    /* BUTTON TEXT */
+    /* TYPOGRAPHY */
+    --font-size-heading: clamp(32px, 6vw, 40px);
+    --font-size-subheading: clamp(15px, 2.5vw, 16px);
+    --font-size-placeholder: 15px;
     --font-size-buttontext: 16px;
-    --font-weight-buttontext: bold;
+    --font-size-helpertext: 13px;
 
-    /* HELPER TEXT */
-    --font-size-helpertext: 14px;
-    --font-weight-helpertext: normal;
+    /* FONTS */
+    --font-weight-heading: 700;
+    --font-weight-subheading: 400;
+    --font-weight-placeholder: 400;
+    --font-weight-buttontext: 500;
+    --font-weight-helpertext: 400;
 
     /* COLORS */
-
-    /* HEADING */
     --heading-color: #000000;
-
-    /* SUBHEADING */
     --subheading-color: #6c727f;
-
-    /* PLACEHOLDER */
     --placeholder-color: #394150;
-    --placeholder-background: #e5e7eb;
-
-    /* BUTTON */
-    --button-background: #284bce;
+    --placeholder-background: #f8fafc; 
+    --button-background: #2550df;      
     --button-text: #ffffff;
-
-    /* HELPER TEXT */
     --helper-color: #6c727f;
-
-    /* CONTAINER */
-    --container-background: #ffffff;
-    --container-box-shadow: #e5e7eb;
-
-    /* BODY */
-    --body-background: #f9fafb;
+    --body-background: #ffffff;        
+    --card-background: #ffffff;        
 }
 
-* {
+/* RESET GLOBAL */
+*, *::before, *::after {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
     background-color: var(--body-background);
     font-family: var(--font-family);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; 
+    padding: 24px;     
+}
+
+/* CONTAINER PRINCIPAL */
+.newsletter-container {
+    width: 100%;
+    max-width: 640px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;        
 }
 
 .header {
     display: flex;
     flex-direction: column;
-    border: 2px solid salmon; 
-    align-items: center;
-    justify-items: center;
-    border-width: 6px;
+    align-items: center; 
+    gap: 20px;
 }
 
 #logo {
-    align-self: center; 
-    justify-self: center;
+    max-width: 160px; 
+    height: auto;
+    margin-bottom: 8px;
 }
 
 #heading {
-    align-self: center;
-    justify-self: center;
     text-align: center;
-    font-family: var(--font-family);
     font-size: var(--font-size-heading);
     font-weight: var(--font-weight-heading);
-    color: var(--color-heading); 
+    color: var(--heading-color); 
+    line-height: 1.2;
 }
 
 #subheading {
-    align-self: center;
-    justify-self: center;
     text-align: center;
-    font-family: var(--font-family);
     font-size: var(--font-size-subheading);
     font-weight: var(--font-weight-subheading);
     color: var(--subheading-color); 
+    line-height: 1.6;
+    max-width: 580px; 
 }
 
-footer {
-    display: flex; 
-    align-content:flex-end;
+
+.form-card {
+    background-color: var(--card-background);
+    width: 100%;
+    max-width: 520px;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05); 
+    border: 1px solid rgba(0, 0, 0, 0.03); 
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
+
+.input-group {
+    display: flex;
+    flex-direction: column; 
+    gap: 16px;
+    width: 100%;
+}
+
+
+input, button {
+    font-family: var(--font-family);
+    padding: 18px 24px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+#placeholder {
+    font-size: var(--font-size-placeholder);
+    font-weight: var(--font-weight-placeholder);
+    color: var(--placeholder-color); 
+    background-color: var(--placeholder-background);
+    border: 1px solid #e5e7eb; 
+    text-align: center; 
+}
+
+
+#buttontext {
+    font-size: var(--font-size-buttontext);
+    font-weight: var(--font-weight-buttontext);
+    color: var(--button-text); 
+    background-color: var(--button-background);
+    cursor: pointer;
+    box-shadow: 0px 4px 12px rgba(37, 80, 223, 0.2); 
+    
+}
+
+#helpertext {
+    text-align: center;
+    font-size: var(--font-size-helpertext);
+    font-weight: var(--font-weight-helpertext);
+    color: var(--helper-color); 
+    line-height: 1.4;
+}
+
+.author-info {
+    font-family: var(--font-family); 
+    font-size: 14px;
+    text-align: bottom; 
+    padding:0%;
+      
+}
+
+.author-info a {
+    text-decoration: none;
+    font-family: var(--font-family); 
+}
+
+
+
+@media (min-width: 600px) {
+    .form-card {
+        padding: 32px; 
+    }
+}
